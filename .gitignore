@@ -39,3 +39,5 @@ eva1/
 venv/
 env/
 ENV/
+# Entorno virtual local (se recrea con requirements.txt)
+eva1/
